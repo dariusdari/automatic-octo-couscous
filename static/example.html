@@ -1,0 +1,18 @@
+{% for example in temple %}
+<div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="{{ example.image }}" alt="Card image cap">
+  <div class="card-body">
+    <h5 class="card-title">{{ example.name }}</h5>
+    <p class="card-text">{{ example.description }}</p>
+    <p class="card-text">Price - {{ example.price }}</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+    <div>
+    सुखस्य मूलं धर्मः । धर्मस्य मूलं अर्थः । अर्थस्य मूलं राज्यं । राज्यस्य मूलं इन्द्रिय जयः । इन्द्रियाजयस्य मूलं विनयः । विनयस्य मूलं वृद्धोपसेवा॥
+
+The root of happiness is Dharma (ethics, righteousness), the root of Dharma is Artha (economy, polity), the root of Artha is right governance, the root of right governance is victorious inner-restraint, the root of victorious inner-restraint is humility, the root of humility is serving the aged.
+
+
+  </div>
+</div>
+{% endfor %}

@@ -1,0 +1,22 @@
+<html>
+<body>
+<h1>
+welcome to django project </h1>
+
+<h1>Members</h1>
+  
+<ul>
+  {% for x in mymembers %}
+    <li><a href="details/">   {{ x.firstname }}      {{ x.lastname }}       </a></li>
+  {% endfor %}
+</ul>
+
+
+ <!-- <ul>
+	{%for x in mymembers%}
+		<li>{{x.firstname}} {{x.lastname}} </li>
+	{%endfor%}
+</ul> -->
+
+</body>
+</html>
